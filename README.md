@@ -1,4 +1,4 @@
-<p align="center"><img src="./header.svg" width="100%" alt="GODxSHUB"></p>
+<p align="center"><img src="./header.gif" width="100%" alt="Shubham"></p>
 
 ## About me
 - 🔭 Working on: *your project*
